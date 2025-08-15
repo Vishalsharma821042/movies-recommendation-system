@@ -1,0 +1,21 @@
+# To create the virtual environment
+D:\5th SEM\Movies recommondation>python -m venv ml_learning
+
+
+#To Activate the environment
+D:\5th SEM\Movies recommondation>ml_learning\Scripts\activate
+
+##To Deactivate the environment
+deactivate
+
+#To run the movies.py file
+streamlit run app.py
+
+#make a python version environment
+py -3.11 -m venv(your folder name)
+
+#specific version library install
+pip install nltk==3.8.1
+ 
+#To make the copy of environment 
+pip freeze >requirements.txt
